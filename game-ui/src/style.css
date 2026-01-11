@@ -1,0 +1,150 @@
+:root {
+  --bg-color: #0d1117;
+  --bg-secondary: #161b22;
+  --text-primary: #c9d1d9;
+  --text-secondary: #8b949e;
+  --accent-color: #58a6ff;
+  --border-color: #30363d;
+  --card-bg: #161b22;
+  --card-border: #30363d;
+  --hover-color: #1f242c;
+  --header-height: 64px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'PingFang SC', system-ui, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+/* Element Plus Dark Overrides */
+.el-card {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--card-border) !important;
+  color: var(--text-primary) !important;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.el-card__header {
+  border-bottom: 1px solid var(--border-color) !important;
+  padding: 16px 20px !important;
+}
+
+.el-button--primary {
+  background-color: #238636 !important; /* GitHub/Prydwen Greenish */
+  border-color: #238636 !important;
+  color: white !important;
+}
+.el-button--primary:hover {
+  background-color: #2ea043 !important;
+  border-color: #2ea043 !important;
+}
+
+.el-button--default {
+  background-color: #21262d !important;
+  border-color: #30363d !important;
+  color: var(--text-primary) !important;
+}
+.el-button--default:hover {
+  background-color: #30363d !important;
+  border-color: #8b949e !important;
+}
+
+.el-input__wrapper {
+  background-color: #0d1117 !important;
+  box-shadow: 0 0 0 1px #30363d inset !important;
+}
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px #58a6ff inset !important;
+}
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 2px #58a6ff inset !important;
+}
+
+.el-menu {
+  background-color: var(--bg-secondary) !important;
+  border-right: none !important;
+}
+.el-menu-item {
+  color: var(--text-primary) !important;
+}
+.el-menu-item:hover, .el-menu-item.is-active {
+  background-color: #1f242c !important;
+  color: #58a6ff !important;
+}
+
+.el-tabs__item {
+  color: var(--text-secondary) !important;
+}
+.el-tabs__item.is-active {
+  color: #58a6ff !important;
+}
+.el-tabs__nav-wrap::after {
+  background-color: var(--border-color) !important;
+}
+
+.el-tag {
+  border: none !important;
+}
+.el-tag--info {
+  background-color: rgba(110, 118, 129, 0.4) !important;
+  color: #c9d1d9 !important;
+}
+.el-tag--success {
+  background-color: rgba(35, 134, 54, 0.4) !important;
+  color: #7ee787 !important;
+}
+.el-tag--warning {
+  background-color: rgba(187, 128, 9, 0.4) !important;
+  color: #e3b341 !important;
+}
+.el-tag--danger {
+  background-color: rgba(218, 54, 51, 0.4) !important;
+  color: #f85149 !important;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Glass/Modern Effects */
+.glass-panel {
+  background: rgba(22, 27, 34, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
